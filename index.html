@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire Stylé</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Contact</h2>
+    <form id="form">
+        <div class="form-group">
+            <label>Nom</label>
+            <input type="text" id="nom">
+            <div class="error" id="errorNom"></div>
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="email">
+            <div class="error" id="errorEmail"></div>
+        </div>
+
+        <div class="form-group">
+            <label>Message</label>
+            <textarea id="message"></textarea>
+            <div class="error" id="errorMessage"></div>
+        </div>
+
+        <button type="submit">Envoyer</button>
+    </form>
+
+    <div class="success" id="successMsg"></div>
+</div>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
